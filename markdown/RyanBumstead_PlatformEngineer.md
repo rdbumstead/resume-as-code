@@ -115,7 +115,8 @@ Platform Engineer with nearly a decade designing governed Salesforce platforms f
 
 - Live reference implementation of enterprise Salesforce architecture patterns at ryanbumstead.com since October 2026.
 - Contract-first APIs using OpenAPI 3.0 with Apex orchestration.
-- Experience Cloud LWR frontend with GraphQL data access and governed customization boundaries.
+- Static front end on Cloudflare, built from the same Lightning Web Components as the first Experience Cloud version, with Salesforce kept as the system of record.
+- Mobile load in lab tests (largest contentful paint) cut from over 7 seconds to under 3 by that move.
 - CI/CD with check only validation against production, delta deploys, a daily live smoke test, and deploy evidence published as platform events.
 
 ### [Education Cloud Reference Architecture](https://rdbumstead.github.io/smart-education-group-sf-edcloud/)

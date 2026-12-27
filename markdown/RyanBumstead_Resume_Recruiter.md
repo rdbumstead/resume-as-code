@@ -60,7 +60,8 @@ Salesforce Platform Architect with nearly a decade on the platform, focused on h
 
 **[Salesforce Platform Architect Portfolio](https://github.com/rdbumstead/salesforce-platform-architect-portfolio)**
 
-- Built and launched ryanbumstead.com on Experience Cloud (LWR), documented in 45 [Architectural Decision Records](https://github.com/rdbumstead/salesforce-platform-architect-portfolio/tree/main/docs/adr) and a [Systems Architecture Specification](https://github.com/rdbumstead/salesforce-platform-architect-portfolio/blob/main/docs/guides/03-SAS.md).
+- Launched ryanbumstead.com on Experience Cloud, then moved the front end to static pages on Cloudflare and cut mobile load in lab tests from over 7 seconds to under 3.
+- Documented the architecture in 45 [Architectural Decision Records](https://github.com/rdbumstead/salesforce-platform-architect-portfolio/tree/main/docs/adr) and a [Systems Architecture Specification](https://github.com/rdbumstead/salesforce-platform-architect-portfolio/blob/main/docs/guides/03-SAS.md).
 - Implemented contract-first APIs, governed AI with a fallback provider, and CI/CD with production validation and a daily live smoke test.
 
 **[Education Cloud Reference Architecture](https://rdbumstead.github.io/smart-education-group-sf-edcloud/)**
