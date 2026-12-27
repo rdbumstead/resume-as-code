@@ -204,10 +204,10 @@ flowchart LR
 - Delivered custom Salesforce applications managing full lifecycle from requirements to production.
 - Defined platform standards for security, data modeling, automation, and deployment practices.
 
-**Key Project — Metropolitan Community College Career Skills Application:**
+**Key Project: Workforce Development Application**
 
-- Architected and developed a custom workforce development application using Contacts as Students.
-- Designed and implemented custom objects: Employments, Training Programs, Training Courses, Tuition Assistance, Certifications, Supportive Programs, Supportive Services, Training Course Members, and Funding.
+- Architected and developed a custom workforce development application for a client.
+- Designed and implemented its custom data model.
 - Created Flow automations and Apex triggers with handler patterns to meet complex business requirements.
 - Managed complete application lifecycle from planning through implementation and ongoing enhancements.
 

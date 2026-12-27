@@ -59,7 +59,7 @@ Work includes greenfield platform builds, multi-org DevOps modernization, and ar
 - Principal architect for Salesforce implementations across nonprofit and higher education organizations.
 - Delivered Salesforce-based grant and workforce platforms supporting government-funded programs and compliance-driven workflows.
 - Led architecture assessments and proofs of concept to inform executive-level platform decisions.
-- Delivered a custom workforce development application at Metropolitan Community College from requirements through production.
+- Delivered a custom workforce development application for a client, from requirements through production.
 - Established platform standards for data modeling, security, automation, and deployment practices across client environments.
 
 ### CRM Developer / Salesforce Technical Lead
