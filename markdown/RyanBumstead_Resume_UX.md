@@ -52,8 +52,8 @@ Salesforce Platform Architect with nearly a decade on the platform, designing cu
 
 **[GlassOps](https://github.com/glassops-platform/glassops) (Open Source)**
 
-- Designing governance as a developer experience with clear pass/fail feedback, now being rebuilt as a CI-agnostic command line tool.
-- Early work, with nothing released yet.
+- Designed governance as a developer experience with clear pass/fail feedback, in a CI-agnostic command line tool.
+- Released, and deploying my portfolio to production.
 
 **[Salesforce Platform Architect Portfolio](https://github.com/rdbumstead/salesforce-platform-architect-portfolio)**
 

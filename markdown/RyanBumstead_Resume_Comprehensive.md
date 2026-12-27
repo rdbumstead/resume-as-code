@@ -320,14 +320,13 @@ _Note: The DevOps model was in its first phase at the time of transition, not ye
 
 ### [GlassOps](https://github.com/glassops-platform/glassops) (Open Source)
 
-**Status: Rebuilding as a CLI, not yet released**
+**Status: Released, and deploying my portfolio to production**
 
-- Rebuilding a governance-first Salesforce DevOps tool as a CI-agnostic command line tool that acts as the CI/CD layer for Salesforce delivery.
-- Defining control-plane architecture independent of CI/CD tooling.
-- Developing a Go runtime, packaged as a Docker container action, that checks freeze windows, runs static analysis, authenticates with JWT, and writes a permit and a deployment contract for the deploy step that follows.
-- Archived the first TypeScript runtime and carried its design into the rebuild.
-
-_Note: GlassOps is early work, with nothing released yet. The permit and contract are not yet signed records._
+- Designed and built a governance-first Salesforce DevOps tool in Go, a CI-agnostic command line tool that acts as the CI/CD layer for Salesforce delivery.
+- Defined a control-plane architecture independent of CI/CD tooling.
+- Checks each change against policy rules, signs a permit for it, deploys only under that permit and then checks production against the plan.
+- Ships as release binaries, a container image and a GitHub Marketplace action.
+- Replaced the first TypeScript runtime and carried its design into the Go version.
 
 ---
 
@@ -347,7 +346,7 @@ _Note: GlassOps is early work, with nothing released yet. The permit and contrac
 ### [Education Cloud Reference Architecture](https://rdbumstead.github.io/smart-education-group-sf-edcloud/)
 
 - Designed a K-12 admissions platform on Salesforce Education Cloud using OmniStudio orchestration (7 OmniScripts, 14 DataRaptors, 2 Integration Procedures), Flow automation, and a custom Lightning Console advisor application.
-- Implemented a canonical applicant lifecycle (`Inquiry -> Enrolled`) with deterministic student identity handling and idempotent application submission patterns.
+- Defined one applicant lifecycle (`Inquiry -> Enrolled`) on standard Education Cloud objects, and recorded why a more complex identity design was rejected for a first phase.
 - Established least-privilege security architecture using Permission Set Groups and persona-based workspace controls.
 - Authored 17 Architecture Decision Records documenting trade-offs, superseded decisions, and implementation rationale in a published MkDocs site with Mermaid diagrams.
 - Automated Salesforce metadata documentation generation using GlassOps Knowledge Module patterns.
@@ -356,7 +355,7 @@ _Note: GlassOps is early work, with nothing released yet. The permit and contrac
 
 ### Resume as Code
 
-**Status: Released (v2.1.0)**
+**Status: Released**
 
 - Built an event-driven pipeline converting Markdown into immutable PDF artifacts.
 - Decoupled PII using GitHub Secrets for safe public repository visibility.

@@ -122,18 +122,16 @@ _Note: The DevOps model was in its first phase at the time of transition, not a 
 
 ### [GlassOps](https://github.com/glassops-platform/glassops) (Open Source)
 
-**Status: Rebuilding as a CLI, not yet released**
+**Status: Released, and deploying my portfolio to production**
 
-- Rebuilding a governance-first Salesforce DevOps tool as a CI-agnostic command line tool.
-- Developing a Go runtime that checks freeze windows, runs static analysis, authenticates with JWT, and writes a deployment contract for the deploy step that follows.
-- Keeping governance logic separate from the tools that run the deploy.
-
-_Note: GlassOps is early work, with nothing released yet._
+- Designed and built a governance-first Salesforce DevOps tool in Go, as a CI-agnostic command line tool.
+- Checks each change against policy rules, signs a permit for it, deploys only under that permit and then checks production against the plan.
+- Kept governance logic separate from the tools that run the deploy.
 
 ### [Education Cloud Reference Architecture](https://rdbumstead.github.io/smart-education-group-sf-edcloud/)
 
 - Designed a K-12 admissions platform on Salesforce Education Cloud using OmniStudio orchestration (7 OmniScripts, 14 DataRaptors, 2 Integration Procedures), Flow automation, and a custom Lightning Console advisor app.
-- Implemented a canonical student lifecycle model (Inquiry → Enrolled) with deterministic applicant identity and idempotent application submission design.
+- Defined one student lifecycle (Inquiry → Enrolled) on standard Education Cloud objects, and recorded why a more complex identity design was rejected for a first phase.
 - Established least-privileged access architecture using Permission Set Groups and a persona-based advisor workspace.
 - Produced 17 Architecture Decision Records documenting design choices, trade-offs, and superseded decisions; published as a MkDocs GitHub Pages site with Mermaid diagrams.
 - Automated Salesforce metadata documentation generation using GlassOps Knowledge Module.
