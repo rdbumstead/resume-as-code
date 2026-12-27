@@ -54,8 +54,8 @@ Salesforce Platform Architect with nearly a decade on the platform, focused on h
 
 **GlassOps (Open Source)**
 
-- Rebuilding a governance-first Salesforce DevOps tool as a CI-agnostic command line tool, with a Go runtime in progress.
-- Early work, with nothing released yet.
+- Designed and built a governance-first Salesforce DevOps tool in Go, now released and deploying my portfolio to production.
+- Signs a permit for each change, deploys only under that permit and then checks production against the plan.
 
 **Salesforce Platform Architect Portfolio**
 

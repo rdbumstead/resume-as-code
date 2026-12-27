@@ -95,14 +95,13 @@ Platform Engineer with nearly a decade designing governed Salesforce platforms f
 
 ### GlassOps (Open Source)
 
-**Status: Rebuilding as a CLI, not yet released**
+**Status: Released, and deploying my portfolio to production**
 
-- Rebuilding GlassOps as a CI-agnostic command line tool that acts as the CI/CD layer for Salesforce delivery.
+- Designed and built a CI-agnostic command line tool in Go that acts as the CI/CD layer for Salesforce delivery.
 - Designed a governance control plane decoupled from execution tooling.
-- Developing a Go runtime, packaged as a Docker container action, that checks freeze windows, runs static analysis, authenticates with JWT, and writes a permit and a deployment contract.
-- Archived the first TypeScript runtime and carried its design into the rebuild.
-
-_Note: GlassOps is early work, with nothing released yet._
+- Checks each change against policy rules, signs a permit for it, deploys only under that permit and then checks production against the plan.
+- Ships as release binaries, a container image and a GitHub Marketplace action.
+- Replaced the first TypeScript runtime and carried its design into the Go version.
 
 ### Setup Salesforce CLI
 
@@ -121,7 +120,7 @@ _Note: GlassOps is early work, with nothing released yet._
 ### Education Cloud Reference Architecture
 
 - Designed a K-12 admissions reference implementation on Salesforce Education Cloud with OmniStudio orchestration, Flow automation, and a role-optimized advisor console.
-- Modeled an end-to-end applicant lifecycle (`Inquiry -> Enrolled`) with deterministic identity handling and idempotent submission behavior.
+- Modeled an end-to-end applicant lifecycle (`Inquiry -> Enrolled`) on standard Education Cloud objects, and recorded why a more complex identity design was rejected for a first phase.
 - Authored architecture decisions and trade-off records in a published documentation site to demonstrate governance-first implementation patterns.
 
 ### Resume as Code
