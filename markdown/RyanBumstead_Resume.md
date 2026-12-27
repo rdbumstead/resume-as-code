@@ -60,7 +60,7 @@ Work includes greenfield platform builds, multi-org DevOps modernization, and ar
 - Principal architect for Salesforce implementations across nonprofit and higher education organizations.
 - Delivered Salesforce-based grant and workforce platforms supporting government-funded programs and compliance-driven workflows.
 - Led architecture assessments and proofs of concept to inform executive-level platform decisions.
-- Delivered a custom workforce development application at Metropolitan Community College from requirements through production.
+- Delivered a custom workforce development application for a client, from requirements through production.
 - Established platform standards for data modeling, security, automation, and deployment practices across client environments.
 
 ### CRM Developer / Salesforce Technical Lead
@@ -146,7 +146,7 @@ _Note: GlassOps is early work, with nothing released yet._
 ### [Salesforce Platform Architect Portfolio](https://github.com/rdbumstead/salesforce-platform-architect-portfolio)
 
 - Launched ryanbumstead.com in October 2026, an Experience Cloud (LWR) site that runs on the platform it describes.
-- Authored 34 [Architectural Decision Records](https://github.com/rdbumstead/salesforce-platform-architect-portfolio/tree/main/docs/adr) and six enterprise guides, including a Systems Architecture Specification.
+- Authored 45 [Architectural Decision Records](https://github.com/rdbumstead/salesforce-platform-architect-portfolio/tree/main/docs/adr) and six enterprise guides, including a Systems Architecture Specification.
 - Built contract-first System and Process APIs in OpenAPI 3.0, served by Apex REST behind OAuth 2.0 client credentials.
 - Shipped a governed AI dispatch with Gemini grounded on portfolio records and a deterministic local template fallback.
 - Automated delivery with pull request validation against production, delta deploys, and a daily live smoke test.

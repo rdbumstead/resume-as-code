@@ -205,10 +205,10 @@ flowchart LR
 - Delivered custom Salesforce applications managing full lifecycle from requirements to production.
 - Defined platform standards for security, data modeling, automation, and deployment practices.
 
-**Key Project — Metropolitan Community College Career Skills Application:**
+**Key Project: Workforce Development Application**
 
-- Architected and developed a custom workforce development application using Contacts as Students.
-- Designed and implemented custom objects: Employments, Training Programs, Training Courses, Tuition Assistance, Certifications, Supportive Programs, Supportive Services, Training Course Members, and Funding.
+- Architected and developed a custom workforce development application for a client.
+- Designed and implemented its custom data model.
 - Created Flow automations and Apex triggers with handler patterns to meet complex business requirements.
 - Managed complete application lifecycle from planning through implementation and ongoing enhancements.
 
@@ -334,7 +334,7 @@ _Note: GlassOps is early work, with nothing released yet. The permit and contrac
 ### Salesforce Platform Architect Portfolio
 
 - Launched ryanbumstead.com in October 2026, an Experience Cloud (LWR) site that runs on the platform it describes.
-- Authored 34 [Architectural Decision Records](https://github.com/rdbumstead/salesforce-platform-architect-portfolio/tree/main/docs/adr), a [Systems Architecture Specification](https://github.com/rdbumstead/salesforce-platform-architect-portfolio/blob/main/docs/guides/03-SAS.md), and five other enterprise guides.
+- Authored 45 [Architectural Decision Records](https://github.com/rdbumstead/salesforce-platform-architect-portfolio/tree/main/docs/adr), a [Systems Architecture Specification](https://github.com/rdbumstead/salesforce-platform-architect-portfolio/blob/main/docs/guides/03-SAS.md), and five other enterprise guides.
 - Designed API-first integration architectures using OpenAPI 3.0, with a System API and a Process API served by Apex REST behind OAuth 2.0 client credentials.
 - Built token vending so any reviewer can call the live APIs with a short-lived token.
 - Built the Experience Cloud LWR frontend with GraphQL data access and governed customization boundaries.
