@@ -59,7 +59,8 @@ Salesforce Platform Architect with nearly a decade on the platform, focused on h
 
 **Salesforce Platform Architect Portfolio**
 
-- Built and launched ryanbumstead.com on Experience Cloud (LWR), documented in 34 Architectural Decision Records and a Systems Architecture Specification.
+- Launched ryanbumstead.com on Experience Cloud, then moved the front end to static pages on Cloudflare and cut mobile load in lab tests from over 7 seconds to under 3.
+- Documented the architecture in 45 Architectural Decision Records and a Systems Architecture Specification.
 - Implemented contract-first APIs, governed AI with a fallback provider, and CI/CD with production validation and a daily live smoke test.
 
 **Education Cloud Reference Architecture**

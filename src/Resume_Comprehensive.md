@@ -107,11 +107,11 @@ graph LR
 
     %% ========= NODES =========
     User((User))
-    LWR[Experience Cloud<br/>LWR]
-    GQL[Salesforce<br/>GraphQL]
+    LWR[Cloudflare Pages<br/>Static front end]
+    GQL[Site build<br/>Read only export]
     Apex[Apex Runtime<br/>with the Local Template]
     DB[(Custom Objects)]
-    AI[Gemini API]
+    AI[Agentforce and<br/>Gemini API]
     Jira[Jira Cloud API]
     GitHub[GitHub API]
 
@@ -331,12 +331,13 @@ _Note: The DevOps model was in its first phase at the time of transition, not ye
 
 ### Salesforce Platform Architect Portfolio
 
-- Launched ryanbumstead.com in October 2026, an Experience Cloud (LWR) site that runs on the platform it describes.
-- Authored 34 Architectural Decision Records, a Systems Architecture Specification, and five other enterprise guides.
+- Launched ryanbumstead.com in October 2026 on Experience Cloud, then moved the front end to static pages on Cloudflare, with Salesforce kept as the system of record.
+- Cut mobile load in lab tests (largest contentful paint) from over 7 seconds to under 3 with that move.
+- Authored 45 Architectural Decision Records, a Systems Architecture Specification, and five other enterprise guides.
 - Designed API-first integration architectures using OpenAPI 3.0, with a System API and a Process API served by Apex REST behind OAuth 2.0 client credentials.
 - Built token vending so any reviewer can call the live APIs with a short-lived token.
-- Built the Experience Cloud LWR frontend with GraphQL data access and governed customization boundaries.
-- Built a governed AI dispatch with Gemini grounded on portfolio records and a deterministic local template fallback.
+- Built the front end from Lightning Web Components, exported to static pages at each site build.
+- Built a governed AI dispatch, Agentforce first and Gemini second, grounded on portfolio records with a local template as the last fallback.
 - Built live observability of governor limits, org quotas, and circuit breakers, plus an outage simulation that shows the cached fallback.
 - Automated delivery with pull request validation against production, delta deploys, and a read only live smoke test after each deploy and once a day.
 
